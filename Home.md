@@ -1,0 +1,2 @@
+- [Initial inspiration and brainstorming](http://sawyer.dropmark.com/234211)
+- [Progress](wiki/progress)
